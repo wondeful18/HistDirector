@@ -1,0 +1,14 @@
+{
+  "characters": [
+    {
+      "id": "tiemuzhen_young",
+      "displayName": "铁木真",
+      "portrait": "half_body/tiemuzhen_11/spriteFrame"
+    },
+    {
+      "id": "jamukha_young",
+      "displayName": "札木合",
+      "portrait": "half_body/zhamuhe_11/spriteFrame"
+    }
+  ]
+}

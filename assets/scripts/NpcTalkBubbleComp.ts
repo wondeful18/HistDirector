@@ -23,9 +23,6 @@ export class NpcTalkBubbleComp extends Component {
         console.log(`${LOG_TAG}[bubble] onLoad node=${this.node.name}, hasSprite=${!!this._bubbleSprite}, hasLabel=${!!this.contentText}`);
     }
 
-    /**
-     * 打字机显示逻辑
-     */
     public playTalk(text: string, pos: Vec3, speed: number = 0.08, side: TalkSide = 'left', onComplete: (() => void) | null = null) {
         this.node.active = true;
         this.node.setPosition(pos);
@@ -68,7 +65,6 @@ export class NpcTalkBubbleComp extends Component {
         const scaleX = side === 'right' ? -1 : 1;
         this.node.setScale(new Vec3(scaleX, 1, 1));
 
-        // 气泡节点镜像后，文字节点再反向镜像，避免字也变反。
         if (this.contentText) {
             this.contentText.node.setScale(new Vec3(scaleX, 1, 1));
         }
@@ -127,5 +123,3 @@ export class NpcTalkBubbleComp extends Component {
         }
     }
 }
-
-

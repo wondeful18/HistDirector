@@ -1,0 +1,54 @@
+{
+  "id": "young_tiemuzhen_001",
+  "title": "少年铁木真与札木合结安答",
+  "defaultTypingSpeed": 0.06,
+  "timing": {
+    "openingDelay": 1,
+    "firstLineDelay": 2,
+    "finishDelay": 2
+  },
+  "layout": {
+    "bubble": {
+      "left": {
+        "x": -100,
+        "y": 200,
+        "z": 0
+      },
+      "right": {
+        "x": 100,
+        "y": 200,
+        "z": 0
+      }
+    }
+  },
+  "actors": [
+    {
+      "slot": "left",
+      "characterId": "tiemuzhen_young"
+    },
+    {
+      "slot": "right",
+      "characterId": "jamukha_young"
+    }
+  ],
+  "steps": [
+    {
+      "type": "line",
+      "speakerId": "tiemuzhen_young",
+      "text": "安答，不止那一杯酒。",
+      "speed": 0.08
+    },
+    {
+      "type": "line",
+      "speakerId": "jamukha_young",
+      "text": "但这杯酒，足以让我们烧掉整片草原。",
+      "speed": 0.05
+    },
+    {
+      "type": "line",
+      "speakerId": "tiemuzhen_young",
+      "text": "既然如此，那就让长生天见证这一刻吧。",
+      "speed": 0.1
+    }
+  ]
+}
